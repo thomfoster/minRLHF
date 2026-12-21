@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "languages": [
+    {
+      "name": "python",
+      "package_manager": "pip",
+      "markers": [
+        "setup.py",
+        "requirements.txt"
+      ]
+    }
+  ],
+  "generated": {
+    "by": "repo-env-scan/v1",
+    "at": "2026-12-21",
+    "evidence": [
+      "requirements.txt",
+      "setup.py"
+    ]
+  }
+}
